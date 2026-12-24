@@ -1,88 +1,339 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AI Prompts — MCD1740 Assignment 4 (Ransomware)</title>
-  <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Prompts – Ransomware | Cyber Safety Campaign</title>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <main class="container">
+  <!-- Reading Progress Bar -->
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-bar" id="readingProgress"></div>
+  </div>
+
+  <div class="page-wrapper">
+    <!-- Top Header -->
     <header class="page-header">
-      <h1>AI Prompts</h1>
-      <p class="subtitle">MCD1740 Assignment 4 &mdash; Cyber Safety Campaign</p>
+      <div class="header-top">
+        <div>
+          <h1>AI Prompts – Ransomware</h1>
+          <p class="subtitle">
+            MCD1740 Assignment 4 – Cyber Safety Campaign (Attack &amp; Prevention Documentation)
+          </p>
+        </div>
+        <button type="button" class="toggle-all-btn" id="toggleAllDetails" aria-expanded="false">
+          Expand All Summaries
+        </button>
+      </div>
+
+      <!-- Navigation Anchors (matches example layout in a blue theme) -->
+      <nav class="part-nav" aria-label="Section navigation">
+        <a href="#part1" class="nav-pill nav-pill--attack is-active" data-target="part1">
+          Part 1: Haoyue Chen (Cyber Attack)
+        </a>
+        <a href="#part2" class="nav-pill nav-pill--prevention" data-target="part2">
+          Part 2: Jixuan Liu (Prevention &amp; Protection)
+        </a>
+      </nav>
     </header>
 
-    <section class="card meta-card" aria-label="Student and topic details">
-      <p class="meta-row"><strong>Student Name:</strong> <span>Haoyue Chen</span></p>
-      <p class="meta-row"><strong>Cyber Safety Topic:</strong> <span>Ransomware</span></p>
-      <p class="meta-row"><strong>Activity:</strong> <span>Cyber Attack</span></p>
-    </section>
-
-    <section class="card" aria-labelledby="prompt-1-heading">
-      <h2 id="prompt-1-heading">Prompt 1</h2>
-
-      <div class="field-group">
-        <h3 class="field-label">Prompt used:</h3>
-        <div class="content-box" id="prompt-1-text">
-          <p><a href="https://sites.google.com/monashcollege.edu.au/mcd1740assignment4example" target="_blank" rel="noopener noreferrer">https://sites.google.com/monashcollege.edu.au/mcd1740assignment4example</a></p>
-          <p>Open the Google site link I gave you and create a zip file with the theme &quot;Ransomware: A form of malware that locks or encrypts files, demanding a financial payment to restore access.&quot; following the approximate format and content template of the Cyber Attack section in Cyber Safety Topic 1, with the purpose of creating a A safe classroom simulation show. I will upload this compressed file to Github and obtain the URL. The zip file you need to provide me with should include four files: README.md, index.html, script.js, and styles.css. The webpage color scheme style is black background, white Arial font, and other parts can use different shades of blue.</p>
+    <main>
+      <!-- ================================================================ -->
+      <!-- PART 1: HAOYUE CHEN – CYBER ATTACK                               -->
+      <!-- ================================================================ -->
+      <section id="part1" class="doc-section" aria-labelledby="part1-heading">
+        <!-- Section Banner Card -->
+        <div class="section-banner section-banner--attack">
+          <h2 id="part1-heading">Part 1: Haoyue Chen – Cyber Attack</h2>
+          <span class="role-badge role-badge--attack">RANSOMWARE ATTACK</span>
         </div>
-      </div>
 
-      <div class="field-group">
-        <h3 class="field-label">AI Response:</h3>
-        <div class="content-box" id="response-1-text">
-          <p>The following link shows a more detailed dialogue process <a href="https://gemini.google.com/share/d/1sDFU9th1HRf_8yd13H4Jz20tK_bFKGjy?usp=sharing" target="_blank" rel="noopener noreferrer">https://gemini.google.com/share/d/1sDFU9th1HRf_8yd13H4Jz20tK_bFKGjy?usp=sharing</a></p>
+        <!-- Metadata Card -->
+        <article class="card meta-card">
+          <ul class="meta-list">
+            <li><strong>Student Name:</strong> Haoyue Chen</li>
+            <li><strong>Cyber Safety Topic:</strong> Ransomware</li>
+            <li><strong>Activity:</strong> Cyber Attack Demonstration</li>
+          </ul>
+        </article>
+
+        <!-- Prompt 1 Card -->
+        <article class="card">
+          <h3>Prompt 1</h3>
+
+          <div class="field-group">
+            <span class="field-label">Prompt used:</span>
+            <div class="inner-box" id="p1-prompt1">
+              I am doing a Cyber Safety Campaign assignment on Ransomware. Help me create a Cyber Attack Demonstration webpage following the assignment requirements.
+            </div>
+          </div>
+
+          <div class="field-group">
+            <span class="field-label">AI Response:</span>
+            <div class="inner-box">
+              <p>
+                Provided an initial classroom demonstration structure outlining how ransomware progresses from initial delivery through five stages: Entry, Execution, Discovery, Encryption, and Extortion.
+              </p>
+              <p class="link-row">
+                <strong>AI Conversation Link:</strong>
+                <a
+                  href="https://gemini.google.com/share/d/1bNziNOsOwwFXJaCVnleXI8SamcRGFYRb?usp=sharing"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="conv-link"
+                >
+                  View Full AI Conversation
+                </a>
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Prompt 2 – Refinement Card -->
+        <article class="card">
+          <h3>Prompt 2 – Refinement</h3>
+
+          <div class="field-group">
+            <span class="field-label">Improved prompt:</span>
+            <div class="inner-box" id="p1-prompt2">
+              Turn this Ransomware Attack Demonstration into an interactive HTML classroom simulation with a black background and blue colour scheme. Include an Educational simulation safety notice, a 5-stage interactive stepper (Entry, Execution, Discovery, Encryption, Extortion), stage detail cards (Entry Point, User Computer, File System, Ransom Lock), simulated sample files (essay.docx, budget.xlsx, slides.pptx, photos.zip), a "What is happening?" panel with Reset and Next Stage buttons, a System Monitoring sidebar (Files Encrypted %, System Access %, progress bar, and "Why ransomware is important" bullets), an interactive Student Check multiple-choice quiz, and a prominent Use Generative AI declaration.
+            </div>
+          </div>
+
+          <div class="field-group">
+            <span class="field-label">AI Response:</span>
+            <div class="inner-box">
+              <p>
+                Generated the interactive <strong>Ransomware: Interactive Cyber Attack Demonstration</strong> webpage with safe client-side simulation mechanics, visual monitoring metrics, and student quiz checks. See the full output via the conversation link below or expand the summarised interface overview.
+              </p>
+              <p class="link-row">
+                <strong>AI Conversation Link:</strong>
+                <a
+                  href="https://gemini.google.com/share/d/1bNziNOsOwwFXJaCVnleXI8SamcRGFYRb?usp=sharing"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="conv-link"
+                >
+                  View Full AI Conversation
+                </a>
+              </p>
+
+              <!-- Collapsible Summary of Screenshots 5 & 6 -->
+              <div class="summary-accordion">
+                <button
+                  type="button"
+                  class="accordion-btn"
+                  aria-expanded="false"
+                  aria-controls="attack-summary"
+                  data-accordion="attack-summary"
+                >
+                  <span>Summarised Attack Interface Features</span>
+                  <span class="accordion-icon" aria-hidden="true">+</span>
+                </button>
+                <div id="attack-summary" class="accordion-panel" hidden>
+                  <div class="feature-grid">
+                    <div class="feature-item">
+                      <h4>5-Stage Interactive Flow</h4>
+                      <p>1. Entry (Initial delivery), 2. Execution (Malware launches), 3. Discovery (Scanning files), 4. Encryption (Files locked), 5. Extortion (Payment demand).</p>
+                    </div>
+                    <div class="feature-item">
+                      <h4>Stage Cards &amp; Sample Files</h4>
+                      <p>Highlights Entry Point, User Computer, File System, and Ransom Lock alongside 4 simulated sample files: essay.docx, budget.xlsx, slides.pptx, and photos.zip (4 / 4 accessible at Stage 1).</p>
+                    </div>
+                    <div class="feature-item">
+                      <h4>System Monitoring Panel</h4>
+                      <p>Displays illustrative percentages for Files Encrypted (starts at 0%) and System Access (starts at 100%), a visual progress bar, and four "Why ransomware is important" bullet points.</p>
+                    </div>
+                    <div class="feature-item">
+                      <h4>Controls, Quiz &amp; Safety</h4>
+                      <p>Includes Reset and Next Stage navigation, a "What is happening?" explanation card, a Student Check quiz ("What makes ransomware especially disruptive?"), an Educational simulation banner, and a Use Generative AI banner.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- What Did You Change? Card -->
+        <article class="card">
+          <h3>What Did You Change?</h3>
+          <div class="inner-box">
+            In the initial prompt, I only requested a general Ransomware Attack Demonstration structure. In the refined prompt, I specified an interactive client-side HTML simulation with exact UI components—a 5-stage progression (Entry through Extortion), simulated sample files, illustrative System Monitoring metrics, step-by-step explanations with Reset/Next Stage buttons, a Student Check quiz, and prominent safety and AI-usage declarations. This transformed a static outline into an engaging, hands-on classroom demonstration.
+          </div>
+        </article>
+
+        <!-- Corrections Card -->
+        <article class="card">
+          <h3>Corrections</h3>
+          <div class="inner-box">
+            I verified that the five attack stages, impact explanations, and monitoring percentages accurately illustrate ransomware behaviour at a classroom level without presenting real exploit techniques. For safety, I checked that the page explicitly states it is an educational simulation with no real malware, encryption code, ransom demands, passwords, or network payloads, and that no real files on the viewer's device are accessed or modified.
+          </div>
+        </article>
+      </section>
+
+      <!-- Dashed Section Divider (matches example layout) -->
+      <hr class="section-divider" />
+
+      <!-- ================================================================ -->
+      <!-- PART 2: JIXUAN LIU – PREVENTION & PROTECTION                     -->
+      <!-- ================================================================ -->
+      <section id="part2" class="doc-section" aria-labelledby="part2-heading">
+        <!-- Section Banner Card -->
+        <div class="section-banner section-banner--prevention">
+          <h2 id="part2-heading">Part 2: Jixuan Liu – Prevention &amp; Protection</h2>
+          <span class="role-badge role-badge--prevention">RANSOMWARE PREVENTION</span>
         </div>
-      </div>
-    </section>
 
-    <section class="card" aria-labelledby="prompt-2-heading">
-      <h2 id="prompt-2-heading">Prompt 2 &ndash; Refinement</h2>
+        <!-- Metadata Card -->
+        <article class="card meta-card">
+          <ul class="meta-list">
+            <li><strong>Student Name:</strong> Jixuan Liu</li>
+            <li><strong>Cyber Safety Topic:</strong> Ransomware</li>
+            <li><strong>Activity:</strong> Prevention and Protection Demonstration</li>
+          </ul>
+        </article>
 
-      <div class="field-group">
-        <h3 class="field-label">Improved prompt:</h3>
-        <div class="content-box" id="prompt-2-text">
-          <p>There are two areas that need to be modified here:</p>
-          <ol class="prompt-list">
-            <li>When I clicked on index, it turned white without any color or layout. Please confirm if you have added these parts</li>
-            <li>You don&apos;t need to clearly explain how to prevent it, just add a Student Check section like the example webpage. The second image is more of a demonstration</li>
-          </ol>
-        </div>
-      </div>
+        <!-- Prompt 1 Card -->
+        <article class="card">
+          <h3>Prompt 1</h3>
 
-      <div class="field-group">
-        <h3 class="field-label">AI Response:</h3>
-        <div class="content-box" id="response-2-text">
-          <p>The following link shows a more detailed dialogue process <a href="https://gemini.google.com/share/d/1sDFU9th1HRf_8yd13H4Jz20tK_bFKGjy?usp=sharing" target="_blank" rel="noopener noreferrer">https://gemini.google.com/share/d/1sDFU9th1HRf_8yd13H4Jz20tK_bFKGjy?usp=sharing</a></p>
-        </div>
-      </div>
-    </section>
+          <div class="field-group">
+            <span class="field-label">Prompt used:</span>
+            <div class="inner-box" id="p2-prompt1">
+              My groupmate Haoyue Chen created an interactive Ransomware Cyber Attack Demonstration covering five stages: Entry, Execution, Discovery, Encryption, and Extortion. Help me create a Prevention and Protection webpage for Ransomware following the assignment requirements.
+            </div>
+          </div>
 
-    <section class="card" aria-labelledby="changes-heading">
-      <div class="section-header">
-        <h2 id="changes-heading">What Did You Change?</h2>
-      </div>
-      <div class="content-box">
-        <p>I have modified the color scheme and UI design of the page, as well as the specific information about the internal introduction of the webpage.</p>
-      </div>
-    </section>
+          <div class="field-group">
+            <span class="field-label">AI Response:</span>
+            <div class="inner-box">
+              <p>
+                Provided a layered ransomware defence outline mapping five protective layers (Outer Perimeter, Gatekeeper, Internal Patrol, Backup Vault, and Rescue Plan) directly against the five attack stages.
+              </p>
+              <p class="link-row">
+                <strong>AI Conversation Link:</strong>
+                <a
+                  href="https://www.doubao.com/thread/xTQgJC1isaz1P7V1t"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="conv-link"
+                >
+                  View Full AI Conversation
+                </a>
+              </p>
+            </div>
+          </div>
+        </article>
 
-    <section class="card" aria-labelledby="corrections-heading">
-      <div class="section-header">
-        <h2 id="corrections-heading">Corrections</h2>
-      </div>
-      <div class="content-box">
-        <p>None.</p>
-      </div>
-    </section>
+        <!-- Prompt 2 – Refinement Card -->
+        <article class="card">
+          <h3>Prompt 2 – Refinement</h3>
 
+          <div class="field-group">
+            <span class="field-label">Improved prompt:</span>
+            <div class="inner-box" id="p2-prompt2">
+              Build an interactive HTML defence webpage titled "Ransomware Defence: Build Your Layered Protection" using a fortress analogy and a matching black-and-blue theme. Include a "Five Layers Around Your Core" concentric diagram (1 Perimeter, 2 Gate, 3 Patrol, 4 Vault, 5 Rescue), an Educational simulation notice, a Fortress Readiness meter (100% Protected when all five layers are in place), five selectable defence layers countering each attack stage (e.g., Layer 1 Outer Perimeter with Email &amp; Web Filter, Quick Eyeball Check, Stay Patched, and a "Good habit to practise" tip box), three pillar cards (Be Aware, Be Prepared, Be Resilient), and an interactive Defence Check quiz.
+            </div>
+          </div>
+
+          <div class="field-group">
+            <span class="field-label">AI Response:</span>
+            <div class="inner-box">
+              <p>
+                Generated the interactive <strong>Ransomware Defence: Build Your Layered Protection</strong> webpage featuring the concentric fortress model, layer-by-layer protection guides, habit callouts, core pillars, and a Defence Check quiz. See the full output via the conversation link below or expand the summarised interface overview.
+              </p>
+              <p class="link-row">
+                <strong>AI Conversation Link:</strong>
+                <a
+                  href="https://www.doubao.com/thread/xTQgJC1isaz1P7V1t"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="conv-link"
+                >
+                  View Full AI Conversation
+                </a>
+              </p>
+
+              <!-- Collapsible Summary of Screenshots 7 & 8 -->
+              <div class="summary-accordion">
+                <button
+                  type="button"
+                  class="accordion-btn"
+                  aria-expanded="false"
+                  aria-controls="defence-summary"
+                  data-accordion="defence-summary"
+                >
+                  <span>Summarised Prevention Interface Features</span>
+                  <span class="accordion-icon" aria-hidden="true">+</span>
+                </button>
+                <div id="defence-summary" class="accordion-panel" hidden>
+                  <div class="feature-grid">
+                    <div class="feature-item">
+                      <h4>Five Layers Around Your Core</h4>
+                      <p>Concentric diagram and Fortress Readiness meter (up to 100% Protected) pairing 1. Outer Perimeter (Entry), 2. Gatekeeper (Execution), 3. Internal Patrol (Discovery), 4. Backup Vault (Encryption), and 5. Rescue Plan (Extortion).</p>
+                    </div>
+                    <div class="feature-item">
+                      <h4>Layer 1 Action Cards</h4>
+                      <p>Counters the Entry stage with Email &amp; Web Filter, Quick Eyeball Check (spotting phishing wording, fake updates, odd senders), Stay Patched, and a "Good habit to practise" reminder.</p>
+                    </div>
+                    <div class="feature-item">
+                      <h4>Three Defence Pillars</h4>
+                      <p>Summary cards reinforcing Be Aware (spot tricks and check sources), Be Prepared (keep software updated, security tools active, backups offline), and Be Resilient (recover from tested backups without paying).</p>
+                    </div>
+                    <div class="feature-item">
+                      <h4>Defence Check &amp; Safety Notice</h4>
+                      <p>Interactive quiz ("What is the safest way to get your files back after a ransomware attack?") highlighting restoration from a clean, tested offline backup, plus a clear classroom exercise safety disclaimer.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- What Did You Change? Card -->
+        <article class="card">
+          <h3>What Did You Change?</h3>
+          <div class="inner-box">
+            The initial prompt generated a general list of ransomware prevention tips. In the refined prompt, I mapped every protective layer directly to the five stages in Haoyue Chen's attack demonstration, introduced the fortress analogy and "Five Layers Around Your Core" diagram, matched our group's dark blue design, and requested interactive components (selectable layers, Fortress Readiness bar, practical habits, the three Be Aware / Be Prepared / Be Resilient pillars, and a Defence Check quiz). This made the defence page cohesive, practical, and directly paired with the attack section.
+          </div>
+        </article>
+
+        <!-- Corrections Card -->
+        <article class="card">
+          <h3>Corrections</h3>
+          <div class="inner-box">
+            I reviewed all protection recommendations—such as email and web filtering, verifying unexpected senders and attachments, keeping software patched, and restoring from clean, tested offline backups rather than paying a ransom—to ensure clarity and alignment with safe cybersecurity practices. I also confirmed the webpage states it is a classroom defence exercise only, with no real malware, encryption code, ransom demand, password, or network payload, and makes no changes to real device files.
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- Footer -->
     <footer class="page-footer">
-      <p>This page is a basic template for documenting your generative AI prompting process.</p>
+      <p>
+        This page documents the generative AI prompting process for both the Attack and Prevention demonstrations on Ransomware.
+      </p>
+      <p class="footer-links">
+        <a href="https://gemini.google.com/share/d/1bNziNOsOwwFXJaCVnleXI8SamcRGFYRb?usp=sharing" target="_blank" rel="noopener noreferrer">
+          Haoyue Chen – AI Conversation
+        </a>
+        <span aria-hidden="true">|</span>
+        <a href="https://www.doubao.com/thread/xTQgJC1isaz1P7V1t" target="_blank" rel="noopener noreferrer">
+          Jixuan Liu – AI Conversation
+        </a>
+      </p>
     </footer>
-  </main>
+  </div>
 
-  <script src="script.js" defer></script>
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+    ↑ Top
+  </button>
+
+
+  <script src="script.js"></script>
 </body>
 </html>
